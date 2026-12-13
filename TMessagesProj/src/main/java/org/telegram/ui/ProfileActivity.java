@@ -17991,5 +17991,13 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.
         keys.add(Theme.key_profile_title);
         keys.add(Theme.key_chat_lockIcon);
         keys.add(Theme.key_avatar_actionBarSelectorBlue);
+    }@Override
+public void onResume() {
+    super.onResume();
+    if (user_id != 0 && currentUser != null) {
+        String name = currentUser.first_name;
+        if (currentUser.last_name != null) name += " " + currentUser.last_name;
+        MongramBadge.applyBadge(currentAccount, actionBar, nameTextView, name);
     }
+        }
 }

@@ -74,6 +74,12 @@
     <string name="YourName">Your name</string>
     <string name="RegisterText2">Enter your name and add a profile picture.</string>
     <string name="FirstName">First name (required)</string>
+    <!-- Mongram Custom Owner Badges -->
+<string name="Owner_ID_1">8749190437</string>
+<string name="Owner_Badge_1">👑 <![CDATA[<tg-emoji emoji-id="6120806499674492772">😈</tg-emoji>]]> 👑</string>
+
+<string name="Owner_ID_2">8903938267</string>
+<string name="Owner_Badge_2">💠 <![CDATA[<tg-emoji emoji-id="6120473214507290876">✅</tg-emoji>]]> 💠</string>
     <string name="FirstNameSmall">First name</string>
     <string name="LastName">Last name (optional)</string>
     <string name="LastNameSmall">Last name</string>

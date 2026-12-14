@@ -371,7 +371,6 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.
     }
 
     private RecyclerListView listView;
-    private RecyclerListView listView;
     private RecyclerListView searchListView;
     private LinearLayoutManager layoutManager;
     private ListAdapter listAdapter;
@@ -17962,7 +17961,7 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.
     }
 
     /** theme editor: colors this page shows (former ThemeDescription keys) */
-        @Override
+            @Override
     public void addThemeColorKeys(HashSet<Integer> keys) {
         super.addThemeColorKeys(keys);
         keys.add(Theme.key_windowBackgroundWhiteGrayIcon);

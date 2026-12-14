@@ -17991,7 +17991,9 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.
         keys.add(Theme.key_profile_title);
         keys.add(Theme.key_chat_lockIcon);
         keys.add(Theme.key_avatar_actionBarSelectorBlue);
-            @Override
+    }
+
+    @Override
     public void onResume() {
         super.onResume();
         if (titleTextView != null) {
@@ -18000,4 +18002,4 @@ public class ProfileActivity extends BaseFragment implements NotificationCenter.
                 titleTextView.setText(MongramBadge.getBadge(currentAccount, n));
             }
         }
-            }
+    }

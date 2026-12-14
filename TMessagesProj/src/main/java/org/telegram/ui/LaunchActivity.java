@@ -451,9 +451,10 @@ public class LaunchActivity extends BasePermissionsActivity implements INavigati
         getWindow().setFormat(PixelFormat.OPAQUE);
 
         flagSecureReason = new FlagSecureReason(getWindow(), () -> SharedConfig.passcodeHash.length() > 0 && !SharedConfig.allowScreenCapture);
-        flagSecureReason.attach();
-
+        flagSecureReason.attach()
         super.onCreate(savedInstanceState);
+        // Mongram Premium Auto Loader
+org.telegram.ui.MongramBadge.applyPremium(currentAccount);
         if (Build.VERSION.SDK_INT >= 24) {
             AndroidUtilities.isInMultiwindow = isInMultiWindowMode();
         }
